@@ -12,7 +12,7 @@ This repository is my real QA portfolio. It contains manual testing artifacts, A
 - [x] VS Code
 - [x] Git & GitHub
 - [x] Google Sheets
-- [ ] Postman
+- [x] Postman
 - [ ] Selenium
 - [ ] Playwright
 - [ ] Docker
