@@ -2,8 +2,8 @@ Seven Testing Principles — My Notes
 
 | # | Principle | My Example |
 |---|---|---|
-| 1 | Testing shows the presence of defects, not their absence | Found login bug; no proof bug-free |
-| 2 | Exhaustive testing is impossible | Infinite inputs; sample paths |
+| 1 | Testing shows the presence of defects, not their absence | Found login bug, no proof bug-free |
+| 2 | Exhaustive testing is impossible | Infinite inputs, sample paths |
 | 3 | Early testing saves time and money | Review requirements before coding |
 | 4 | Defect clustering | Most bugs in payment module |
 | 5 | Pesticide paradox | Repeat same tests miss new bugs |
