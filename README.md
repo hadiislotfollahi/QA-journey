@@ -16,7 +16,8 @@ This repository is my real QA portfolio. It contains manual testing artifacts, A
 - [ ] Selenium
 - [ ] Playwright
 - [ ] Docker
-- [ ] Jira / Qase
+- [x] Jira
+- [ ] Qase
 - [ ] Python
 - [ ] SQL
 
